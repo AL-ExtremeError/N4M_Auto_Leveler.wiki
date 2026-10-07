@@ -1,6 +1,6 @@
 ## Latest Update
 
-**Date:** `2026-10-06`
+**Date:** `2026-10-06`  
 **Description:** Strain Gauges:
 
 - Installed Strain Gauges onto Bed and Bracket
