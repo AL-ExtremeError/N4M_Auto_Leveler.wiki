@@ -1,0 +1,22 @@
+## Strain Gauges Wiring Guide
+
+### Key Notes
+- **HX711** requires **3.3V power**, while **RP2040 Zero** uses **5V** → **Logic Level Converter** required.
+- Connect **strain gauge/load cell** to HX711's **A+**, **A-**, **E+**, **E-** pins.
+- Ensure strain gauge is compatible with HX711 (3.3V, 4-wire configuration).
+
+### Pin-Out Mapping
+| Strain Gauge Color | HX711 Pin | Description |
+|--------------------|-----------|-------------|
+| **Red**            | **E+**    | Excitation Positive |
+| **Black**          | **E-**    | Excitation Negative (Ground) |
+| **Yellow**         | **A-**    | Signal Negative |
+| **White**          | **A+**    | Signal Positive |
+
+### Wiring Chart
+| Strain Gauge | Extended Cable | HX711 Pin |
+|--------------|----------------|-----------|
+| Black        | Black          | Red / E+  |
+| Red          | Red            | Black / E-|
+| Yellow       | Blue           | White / A-|
+| White        | Green          | Green / A+|
