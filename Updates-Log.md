@@ -1,5 +1,18 @@
 ## Latest Update
 
+**Date:** `2026-10-06`
+**Description:** Strain Gauges:
+
+- Installed Strain Gauges onto Bed and Bracket
+- Taped down wires all towards rear left corner, same as the bed wiring
+
+- Next Steps
+	- Properly route Strain Gauges wiring internally same as bed cable
+	- Re-Design 3D bracket for PCB Board to mount internally near MCU
+	- Further testing
+
+-----------------------------------------------------------------
+
 **Date:** `2026-10-04`  
 **Description:** First entry in this project, current status:
 
@@ -20,6 +33,6 @@
 			- Determined A+ & A- wires needed to be flipped
 			- This worked perfectly
 - Next Steps
-	- Properly wire up and route all wires from Strain Gauges to back of printe bed frame and route internally same ad bed cable
+	- Properly wire up and route all wires from Strain Gauges to back of printe bed frame and route internally same as bed cable
 	- Design 3D bracket for PCB Board to mount internally near MCU
 	- Further testing
