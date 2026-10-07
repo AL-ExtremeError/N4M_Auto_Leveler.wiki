@@ -39,7 +39,6 @@
 ### **Connectivity & Wiring**
 - **USB-C Cable**
   - To power the RP2040 Zero and connect to a computer for programming.
-  - Link: https://www.amazon.com/dp/B0CQVCG6X6?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
 - **28 AWG Wire**
   - Used for strain gauge connections to the HX711.
