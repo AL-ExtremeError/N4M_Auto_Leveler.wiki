@@ -5,6 +5,8 @@
 - Connect **strain gauge/load cell** to HX711's **A+**, **A-**, **E+**, **E-** pins.
 - Ensure strain gauge is compatible with HX711 (3.3V, 4-wire configuration).
 
+***
+
 ### Pin-Out Mapping
 | Strain Gauge Color | HX711 Pin | Description |
 |--------------------|-----------|-------------|
@@ -13,7 +15,10 @@
 | **Yellow**         | **A-**    | Signal Negative |
 | **White**          | **A+**    | Signal Positive |
 
-### Extended Wiring Chart _(Depending on your wire, the below is based on the wire from the amazon link provided in the hardware section)_
+***
+
+### Extended Wiring Chart 
+#### _(Depending on your wire, the below is based on the wire from the amazon link provided in the hardware section)_
 | Strain Gauge | Extended Cable | HX711 Pin |
 |--------------|----------------|-----------|
 | Black        | Black          | Red / E+  |
