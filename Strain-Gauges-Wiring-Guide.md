@@ -13,7 +13,7 @@
 | **Yellow**         | **A-**    | Signal Negative |
 | **White**          | **A+**    | Signal Positive |
 
-### Wiring Chart
+### Extended Wiring Chart _(Depending on your wire, the below is based on the wire from the amazon link provided in the hardware section)_
 | Strain Gauge | Extended Cable | HX711 Pin |
 |--------------|----------------|-----------|
 | Black        | Black          | Red / E+  |
