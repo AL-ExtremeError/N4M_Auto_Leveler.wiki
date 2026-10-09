@@ -15,7 +15,7 @@
 | **Yellow**         | **A-**    | Signal Negative |
 | **White**          | **A+**    | Signal Positive |
 
-<img width="371" height="331" alt="image" src="https://github.com/user-attachments/assets/8562a6d6-735a-4a81-b0e5-8128e98205d2" />
+<img width="1090" height="903" alt="image" src="https://github.com/user-attachments/assets/7b007aa6-63ce-4cc6-94fd-c63134e1ee97" />
 
 
 ***
