@@ -24,9 +24,9 @@
 #### _(Depending on your wire, the below is based on the wire from the amazon link provided in the hardware section)_
 | Strain Gauge | Extended Cable | HX711 Pin |
 |--------------|----------------|-----------|
-| Black        | Black          | Red / E+  |
-| Red          | Red            | Black / E-|
-| Yellow       | Blue           | White / A-|
-| White        | Green          | Green / A+|
+| Red          | Red            | RED / E+  |
+| Black        | Black          | BLK / E-|
+| Yellow       | Blue           | WHT / A-|
+| White        | Green          | GRN / A+|
 
 <img width="623" height="331" alt="image" src="https://github.com/user-attachments/assets/0bf72ad3-6b9b-4be5-99ab-8891836fbcf0" />
