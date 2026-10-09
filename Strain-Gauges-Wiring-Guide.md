@@ -15,6 +15,9 @@
 | **Yellow**         | **A-**    | Signal Negative |
 | **White**          | **A+**    | Signal Positive |
 
+<img width="371" height="331" alt="image" src="https://github.com/user-attachments/assets/8562a6d6-735a-4a81-b0e5-8128e98205d2" />
+
+
 ***
 
 ### Extended Wiring Chart 
