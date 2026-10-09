@@ -25,3 +25,5 @@
 | Red          | Red            | Black / E-|
 | Yellow       | Blue           | White / A-|
 | White        | Green          | Green / A+|
+
+<img width="623" height="331" alt="image" src="https://github.com/user-attachments/assets/0bf72ad3-6b9b-4be5-99ab-8891836fbcf0" />
